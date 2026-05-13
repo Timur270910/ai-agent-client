@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Agent Client</string>
+    
+    <!-- Config Screen -->
+    <string name="config_title">Настройки</string>
+    <string name="config_api_key_label">API Ключ</string>
+    <string name="config_api_key_hint">Введите ваш API ключ</string>
+    <string name="config_base_url_label">Базовый URL</string>
+    <string name="config_base_url_hint">https://api.openai.com/v1</string>
+    <string name="config_model_label">Модель</string>
+    <string name="config_model_hint">gpt-3.5-turbo</string>
+    <string name="config_save_button">Сохранить и подключиться</string>
+    <string name="config_saved_success">Настройки сохранены</string>
+    <string name="config_error_empty_key">Пожалуйста, введите API ключ</string>
+    
+    <!-- Main Screen Navigation -->
+    <string name="nav_chat">Чат</string>
+    <string name="nav_files">Файлы</string>
+    <string name="nav_console">Консоль</string>
+    <string name="nav_export">Экспорт</string>
+    
+    <!-- Chat Screen -->
+    <string name="chat_input_hint">Введите сообщение...</string>
+    <string name="chat_send_button">Отправить</string>
+    <string name="chat_you_label">Вы</string>
+    <string name="chat_ai_label">AI</string>
+    <string name="chat_apply_code_button">Применить к файлу</string>
+    <string name="chat_code_applied">Код применён к файлу</string>
+    <string name="chat_error_send">Ошибка отправки сообщения</string>
+    <string name="chat_config_required">Сначала настройте API подключение</string>
+    
+    <!-- File Manager Screen -->
+    <string name="files_current_dir">Текущая директория:</string>
+    <string name="files_empty">Папка пуста</string>
+    <string name="files_delete_confirm">Удалить файл?</string>
+    <string name="files_delete">Удалить</string>
+    <string name="files_create_file">Создать файл</string>
+    <string name="files_create_folder">Создать папку</string>
+    <string name="files_file_name_hint">Имя файла</string>
+    <string name="files_folder_name_hint">Имя папки</string>
+    <string name="files_file_content_hint">Содержимое файла</string>
+    <string name="files_save">Сохранить</string>
+    <string name="files_cancel">Отмена</string>
+    <string name="files_file_deleted">Файл удалён</string>
+    <string name="files_file_created">Файл создан</string>
+    <string name="files_folder_created">Папка создана</string>
+    <string name="files_error_create">Ошибка создания</string>
+    
+    <!-- Console Screen -->
+    <string name="console_input_hint">Введите команду...</string>
+    <string name="console_send">↵</string>
+    <string name="console_welcome">Добро пожаловать в виртуальную консоль!\nДоступные команды: ls, mkdir, touch, cat, rm, cd</string>
+    <string name="console_command_error">Ошибка выполнения команды</string>
+    
+    <!-- Export Screen -->
+    <string name="export_title">Экспорт проекта</string>
+    <string name="export_description">Упакуйте текущий проект в ZIP архив и поделитесь им</string>
+    <string name="export_button">Скачать проект (.zip)</string>
+    <string name="export_success">Проект экспортирован</string>
+    <string name="export_error">Ошибка экспорта</string>
+    <string name="export_no_files">Нет файлов для экспорта</string>
+    
+    <!-- Common -->
+    <string name="common_loading">Загрузка...</string>
+    <string name="common_error">Ошибка</string>
+    <string name="common_ok">OK</string>
+    <string name="common_close">Закрыть</string>
+</resources>

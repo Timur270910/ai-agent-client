@@ -1,0 +1,49 @@
+```
+# Gradle
+.gradle/
+build/
+target/
+
+# Android
+*.apk
+*.aar
+*.dex
+local.properties
+gradle-wrapper.properties
+!gradle/wrapper/gradle-wrapper.jar
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.hprof
+
+# Kotlin
+*.kotlin_metadata
+
+# Dependencies
+.libs/
+lib/
+vendor/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+```
